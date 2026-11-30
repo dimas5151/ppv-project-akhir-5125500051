@@ -224,6 +224,21 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="src/ui-pustaka.js"></script>
+    <script>
+      window.DEMO_KIT = {
+        kunciStorage: ['ipk-tracker-courses:v1', 'ipk-tracker-profile:v1'],
+        isiContoh() {
+          const contohCourses = [
+            { id: 'demo-1', name: 'Pemrograman Visual', sks: 3, grade: 4.0 },
+            { id: 'demo-2', name: 'Jaringan Komputer', sks: 3, grade: 3.5 },
+            { id: 'demo-3', name: 'Animasi 2D', sks: 2, grade: 3.25 },
+            { id: 'demo-4', name: 'Workshop UI/UX', sks: 2, grade: 3.0 },
+          ];
+          localStorage.setItem('ipk-tracker-courses:v1', JSON.stringify(contohCourses));
+        },
+      };
+    </script>
+    <script src="demo-kit.js"></script>
     <script type="module" src="src/main.js"></script>
   </body>
 </html>
